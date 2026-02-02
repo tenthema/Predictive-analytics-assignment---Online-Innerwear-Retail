@@ -1,0 +1,16 @@
+# Jupyter and Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Data copies (optional)
+data/processed/
